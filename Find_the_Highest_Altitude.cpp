@@ -11,11 +11,9 @@ gain in altitude between points i and i + 1.
 Return the highest altitude of a point.
 
 Example 1:
-Input:
-gain = [-5,1,5,0,-7]
+Input: gain = [-5,1,5,0,-7]
 
-Output:
-1
+Output: 1
 
 Explanation:
 The altitudes are:
@@ -23,11 +21,9 @@ The altitudes are:
 The highest altitude is 1.
 
 Example 2:
-Input:
-gain = [-4,-3,-2,-1,4,3,2]
+Input: gain = [-4,-3,-2,-1,4,3,2]
 
-Output:
-0
+Output: 0
 
 Explanation:
 The altitudes are:
